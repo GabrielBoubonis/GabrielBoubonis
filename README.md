@@ -2,7 +2,7 @@
 
 **Analista Funcional de Sistemas Informáticos** · Soporte Técnico IT en la Municipalidad de Rosario · 📍 Rosario, Argentina
 
-Relevo procesos, encuentro dónde se traban y los convierto en requisitos claros y en soluciones que funcionan. Desde 2024 trabajo en el Centro Informático de la Dirección General de Parques y Paseos, donde doy soporte a unos 400 usuarios y desarrollo herramientas internas.
+Relevo y modelo procesos, identifico cuellos de botella e ineficiencias operativas, y los traduzco en requisitos funcionales claros y soluciones de software implementables. Desde 2024 integro el Centro Informático de la Dirección General de Parques y Paseos, donde brindo soporte técnico a unos 400 usuarios y desarrollo herramientas internas.
 
 🔎 **Busco mi primer puesto como Analista de Sistemas / Analista Funcional**: part-time por la tarde, presencial en Rosario o remoto en Argentina.
 
@@ -10,10 +10,10 @@ Relevo procesos, encuentro dónde se traban y los convierto en requisitos claros
 
 ## 🚀 Proyectos destacados
 
-### SUA WebServices · integración masiva con el SUAci
+### SUA WebServices · integración masiva con el SUACI
 *Herramienta interna de la Municipalidad de Rosario, co-desarrollada con mi jefe. El código no es público.*
 
-Aplicación web que se conecta por APIs con el **Sistema Único de Atención Ciudadana (SUAci)** para derivar y cerrar solicitudes en forma masiva.
+Aplicación web que se conecta por APIs con el **Sistema Único de Atención Ciudadana (SUACI)** para derivar y cerrar solicitudes en forma masiva.
 
 - **~12.000 solicitudes resueltas** con la herramienta y una circular aprobada por la superioridad.
 - **~1.000 horas de carga manual evitadas**: a 5 minutos por solicitud, más de un mes de trabajo de un equipo de 5 personas.
@@ -21,11 +21,11 @@ Aplicación web que se conecta por APIs con el **Sistema Único de Atención Ciu
 `React` `Redux Toolkit` `Tailwind` `Node.js` `Express` `MongoDB` `JWT`
 
 ### [Sistema de Dictaminado y Rutas Eficientes](https://github.com/GabrielBoubonis/Sistema-Dictaminado-y-Rutas-Eficientes)
-*Trabajo final grupal de Diseño de Sistemas Web (2026), sobre un caso real de Parques y Paseos.* · [Demo en línea](https://proyecto-dictaminadoyrutaseficientes.duckdns.org/)
+*Trabajo final grupal de Practica Profesionalizante II (2026), sobre un caso real de Parques y Paseos.* · [Demo en línea](https://proyecto-dictaminadoyrutaseficientes.duckdns.org/)
 
-PWA para que los ingenieros agrónomos armen su ruta diaria de reclamos de arbolado y completen y firmen con su huella el dictamen técnico en la vereda, también sin señal. El dictamen llega al SUA sin papel y el sistema incluye un tablero para la Dirección.
+PWA con soporte offline-first para que los ingenieros agrónomos planifiquen su ruta diaria de reclamos de arbolado y completen y firmen el dictamen técnico en campo mediante huella (autenticación biométrica), incluso sin conectividad. El dictamen se sincroniza con el SUA de forma digital, sin papel, y el sistema incluye un tablero de control (dashboard) para la Dirección.
 
-**Mi aporte:** relevamiento, requisitos, historias de usuario, casos de uso, modelo entidad-relación, wireframes y documentación técnica.
+**Mi aporte:** relevamiento, requisitos, historias de usuario, casos de uso, modelo entidad-relación, wireframes, documentación técnica y desarrollo de la demo con Claude Code.
 
 `React` `TypeScript` `PWA` `Node.js` `Prisma` `PostgreSQL` `WebAuthn` `Leaflet` `Docker`
 
