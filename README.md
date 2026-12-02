@@ -29,22 +29,22 @@ PWA con soporte offline-first para que los ingenieros agrónomos planifiquen su 
 
 `React` `TypeScript` `PWA` `Node.js` `Prisma` `PostgreSQL` `WebAuthn` `Leaflet` `Docker`
 
-### [Virenna · tienda online de perfumes](https://virenna.com.ar)
-*Emprendimiento propio, en producción con dominio propio.*
+### [Virenna · e-commerce de perfumes](https://virenna.com.ar)
+*Proyecto desarrollado para un emprendimiento, en producción con dominio propio.*
 
-Catálogo con buscador y filtros, carrito persistente, pedidos por WhatsApp, venta por stock y por encargo (pasa a encargo automáticamente cuando se agota) y panel de administración.
+Catálogo con búsqueda y filtros, carrito persistente, checkout por WhatsApp, gestión de ventas por stock y por encargo (conmutación automática a encargo al agotarse el stock) y panel de administración.
 
 `Next.js` `JavaScript` `Vercel`
 
 ### Órbita · app de finanzas personales
-*Proyecto personal (repositorio privado).*
+*Proyecto personal (repositorio privado). En desarrollo.*
 
 App móvil y web que clasifica gastos (fijos, variables y "hormiga"), controla cuotas y tarjetas, y calcula el porcentaje de ahorro y un resumen anual.
 
 `React Native` `Expo` `Supabase` `PostgreSQL` `TypeScript`
 
 ### [Mejora BeeBEEP](https://github.com/GabrielBoubonis/Mejora-Bee-Beep)
-*En curso.* Adaptación de BeeBEEP, mensajería de oficina de código abierto, a las necesidades de una repartición municipal.
+*En desarrollo.* Adaptación de BeeBEEP, mensajería de oficina de código abierto, a las necesidades de una repartición municipal.
 
 `C++` `Qt`
 
@@ -68,4 +68,4 @@ App móvil y web que clasifica gastos (fijos, variables y "hormiga"), controla c
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/gabrielboubonis/) · [boubonisgabriel@gmail.com](mailto:boubonisgabriel@gmail.com) · [virenna.com.ar](https://virenna.com.ar)
+[LinkedIn](https://www.linkedin.com/in/gabrielboubonis/) · [boubonisgabriel@gmail.com](mailto:boubonisgabriel@gmail.com)
